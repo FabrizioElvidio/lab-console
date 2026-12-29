@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Lab Console
+GenericName=Infrastructure Manager
+Comment=Explore clusters, GitOps deployments, servers and runbooks
+Icon=org.labconsole.LabConsole
+Exec=lab-console
+Terminal=false
+Categories=Qt;KDE;System;
+Keywords=Kubernetes;Proxmox;Flux;Argo;WireGuard;SSH;Homelab;
+StartupNotify=true
+Actions=Private;Demo;
+
+[Desktop Action Private]
+Name=Open WireGuard-only workspace
+Exec=lab-console --private
+
+[Desktop Action Demo]
+Name=Explore offline demo
+Exec=lab-console --demo

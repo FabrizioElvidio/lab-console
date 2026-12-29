@@ -1,0 +1,9 @@
+{
+  "name": "Search service",
+  "version": 1,
+  "auth": "Bearer",
+  "views": [
+    {"title": "Health", "path": "/health", "items": "", "name": "", "status": "status", "fields": []},
+    {"title": "Indexes", "path": "/indexes", "items": "results", "name": "uid", "status": "", "fields": ["primaryKey","createdAt","updatedAt"]}
+  ]
+}
